@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #0b0d12;
+    --bg-stone: #12151e;
+    --bg-parchment: #191714;
+    --border-gilded: rgba(201, 162, 85, 0.22);
+    --text-ivory: #efe8d8;
+    --text-muted: #a69d8b;
+    --accent-gold: #c9a255;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #0b0d12;
+    color: #efe8d8;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle Gothic parchment grain overlay */
+.parchment-panel {
+  background: linear-gradient(165deg, rgba(28, 25, 20, 0.94) 0%, rgba(17, 18, 24, 0.96) 100%);
+  border: 1px solid rgba(201, 162, 85, 0.2);
+}
+
+.stone-panel {
+  background: linear-gradient(180deg, rgba(20, 22, 30, 0.95) 0%, rgba(13, 15, 20, 0.98) 100%);
+  border: 1px solid rgba(239, 232, 216, 0.1);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(11, 13, 18, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 85, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 162, 85, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

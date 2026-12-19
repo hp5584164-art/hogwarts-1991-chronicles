@@ -1,0 +1,6 @@
+{
+  "name": "Biên Niên Sử Hogwarts 1991",
+  "description": "Game nhập vai tương tác Visual Novel lấy bối cảnh thế giới phù thủy Hogwarts năm 1991.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
